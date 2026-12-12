@@ -1,6 +1,4 @@
-# Getting Started with Create React App
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Simple ToDo Application
 
 ## Available Scripts
 
@@ -13,10 +11,10 @@ Runs the app in the development mode.
 Two terminals need to be opened, one client and one server
 
 About opening the back-end: cd to the server-express folder <br>
-run npm init, npm install, and npm run start, which will run [http://localhost:4000](http://localhost:4000) and start the express server
+run `npm ci` and `npm run start`, which will run [http://localhost:4000](http://localhost:4000) and start the express server
 
 About opening the front-end: cd to the client folder<br>
-run npm init, npm install, and npm start, which will run [http://localhost:3000](http://localhost:3000)
+run `npm ci` and `npm start`, which will run [http://localhost:3000](http://localhost:3000)
 
 # Homework discription
 
@@ -28,12 +26,7 @@ For details, please visit setupMongo.js under the server-express folder, as well
 
 This project can access mongo db atlas to perform CRUD operations on the database, or use API platforms such as Postman or Insomnia to build and use APIs.
 
-For sample users<br>
-Respectively<br>
-Username: zhihong@gmail.com Password: 123456<br>
-Username: zhe17@depaul.edu Password: 123456<br>
-Username: albert Password: 123456<br>
-
+Create a disposable test user through the registration page. Do not reuse a real account or password.
 
 ## Registration page
 
@@ -88,3 +81,5 @@ In this update, I have changed the display method of time to ISO, because the de
 ![017426092393115b18240090df58a3e](https://github.com/Zhihong9863/CSC436-Web-Application/assets/129224800/d156c092-8b2d-43d4-a65c-3ed345cf8af9)
 
 
+
+Use Node.js 20.19+ (20.x) or 22.12+ to install dependencies. The frontend continues to use port 3000 and `npm run build` outputs to `client/build/` when run from `client/`. The optional `server/` mock API is separate from the documented Express/MongoDB backend.
